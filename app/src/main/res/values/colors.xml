@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 背景与表面（轻量半透明玻璃感，无模糊） -->
+    <color name="bg_root">#EEF1F6</color>
+    <color name="surface">#D9FFFFFF</color>
+    <color name="surface_soft">#B8FFFFFF</color>
+    <color name="stroke">#141B2533</color>
+
+    <!-- 主色 -->
+    <color name="primary">#3577E8</color>
+    <color name="primary_container">#1F3577E8</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <!-- 文本层级 -->
+    <color name="text_primary">#1B2230</color>
+    <color name="text_secondary">#5A6474</color>
+    <color name="text_tertiary">#8B93A3</color>
+
+    <!-- 状态色 -->
+    <color name="danger">#E5484D</color>
+    <color name="danger_container">#1FE5484D</color>
+    <color name="success">#2EA44F</color>
+    <color name="warning">#D9822B</color>
+
+    <!-- 开关 -->
+    <color name="switch_thumb_on">#FFFFFF</color>
+    <color name="switch_thumb_off">#E9ECF1</color>
+    <color name="switch_track_on">#663577E8</color>
+    <color name="switch_track_off">#331B2230</color>
+</resources>
