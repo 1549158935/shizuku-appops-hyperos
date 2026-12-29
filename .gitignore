@@ -1,0 +1,27 @@
+# 本机 SDK 路径，不提交仓库
+local.properties
+
+# 构建产物
+build/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Gradle / Kotlin 缓存
+.gradle/
+.kotlin/
+.caches/
+build.log
+
+# 签名密钥（本项目仅使用 Debug 签名，仓库内不存放任何 keystore）
+*.keystore
+*.jks
+*.p12
+*.pfx
+keystore.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
