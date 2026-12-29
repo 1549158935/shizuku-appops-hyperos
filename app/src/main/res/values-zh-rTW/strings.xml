@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">應用管理</string>
+
+    <string name="status_not_running">未偵測到 Shizuku：請先安裝並啟動 Shizuku</string>
+    <string name="status_no_permission">Shizuku 已連線，尚未授權本應用</string>
+    <string name="status_granted">Shizuku 已授權（以 shell 身分執行）</string>
+    <string name="grant">授權 Shizuku</string>
+
+    <string name="system">系統應用</string>
+    <string name="third_party">第三方應用</string>
+    <string name="enabled">已啟用</string>
+    <string name="disabled">已停用</string>
+
+    <string name="force_stop">強制停止</string>
+    <string name="clear_data">清除資料</string>
+    <string name="uninstall">解除安裝</string>
+    <string name="open_system_details">系統應用詳情</string>
+    <string name="toggle_enable">啟用</string>
+    <string name="toggle_disable">停用</string>
+
+    <string name="perm_section">權限</string>
+    <string name="info_storage">儲存空間與快取</string>
+    <string name="storage_unavailable">目前權限下無法取得（需要系統儲存統計權限）</string>
+
+    <string name="confirm_clear_title">確認清除資料</string>
+    <string name="confirm_clear_msg">清除資料將刪除該應用的所有本機資料（帳號、快取、設定等），且無法復原。確定繼續嗎？</string>
+    <string name="confirm_clear_system_msg">警告：這是系統應用，清除資料可能導致相關系統功能異常。請在明確了解後果時再繼續。</string>
+    <string name="confirm_disable_title">確認停用應用</string>
+    <string name="confirm_disable_msg">停用後該應用及其功能將無法使用。若為系統應用，誤停用可能導致系統介面或功能異常，甚至無法正常啟動。確定繼續嗎？</string>
+    <string name="confirm_uninstall_title">確認解除安裝</string>
+    <string name="confirm_uninstall_msg">解除安裝後該應用及其資料將被刪除。確定繼續嗎？</string>
+
+    <string name="action_ok">確定</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_settings">設定</string>
+
+    <string name="state_granted">已授予</string>
+    <string name="state_denied">已拒絕</string>
+    <string name="state_locked">無法修改</string>
+    <string name="appops_prefix">AppOps：</string>
+    <string name="sensitive_tag">敏感</string>
+
+    <string name="uid">UID</string>
+    <string name="version">版本</string>
+    <string name="first_install">首次安裝</string>
+    <string name="last_update">最後更新</string>
+    <string name="app_name_title">應用名稱</string>
+    <string name="pkg_name">套件名稱</string>
+
+    <string name="action_failed">操作失敗</string>
+    <string name="action_success">操作完成</string>
+    <string name="shizuku_unavailable">Shizuku 未授權或未連線，無法執行操作</string>
+    <string name="unavailable">無法使用</string>
+
+    <string name="tab_list">應用列表</string>
+    <string name="tab_perm">依權限瀏覽</string>
+    <string name="search_hint">搜尋應用名稱或套件名稱</string>
+
+    <string name="filter_all">全部</string>
+    <string name="filter_user">使用者應用</string>
+    <string name="filter_system">系統應用</string>
+    <string name="filter_disabled">已停用</string>
+    <string name="filter_stopped">已停止</string>
+    <string name="filter_privileged">特權應用</string>
+    <string name="filter_special">特殊存取</string>
+
+    <string name="section_detail">應用詳情</string>
+    <string name="section_system_perm">系統權限</string>
+    <string name="section_runtime_perm">執行階段權限</string>
+    <string name="section_ops">應用操作（AppOps）</string>
+    <string name="section_battery">電池</string>
+    <string name="section_network">網路</string>
+
+    <string name="battery_whitelist">電池最佳化白名單</string>
+    <string name="battery_on">已在白名單（背景不受限制）</string>
+    <string name="battery_off">不在白名單（背景可能被限制）</string>
+    <string name="network_unavailable">目前權限下無法取得網路流量與連線資訊</string>
+    <string name="perm_counts">%1$d / %2$d 已授予</string>
+    <string name="special_note">特殊存取狀態僅顯示目前可安全讀取的項目；其餘需在詳情頁授權 Shizuku 後檢視</string>
+
+    <!-- 設定頁 -->
+    <string name="settings_title">設定</string>
+    <string name="settings_appearance">外觀</string>
+    <string name="settings_language">語言</string>
+    <string name="settings_about">關於</string>
+
+    <string name="accent_color">主題色 / 強調色</string>
+    <string name="accent_preset_label">預設顏色</string>
+    <string name="accent_custom">自訂顏色</string>
+    <string name="accent_reset_default">恢復預設顏色</string>
+    <string name="accent_preview">預覽</string>
+
+    <string name="lang_name_zh">简体中文</string>
+    <string name="lang_name_en">English</string>
+    <string name="lang_name_zh_tw">繁體中文</string>
+
+    <!-- 關於頁 -->
+    <string name="about_version_beta">測試版</string>
+    <string name="about_free_notice">本應用免費下載、無廣告、無內購。</string>
+
+    <string name="about_derived_title">開源聲明</string>
+    <string name="about_derived_intro">本應用基於以下開源專案修改而來：</string>
+    <string name="about_origin_project_label">原專案名稱</string>
+    <string name="about_origin_project">OmniShizuku（AppOps 模組）</string>
+    <string name="about_origin_author_label">原作者</string>
+    <string name="about_origin_author">krishna3163</string>
+    <string name="about_origin_repo_label">原專案位址</string>
+    <string name="about_origin_repo_url">https://github.com/krishna3163/OmniShizuku</string>
+    <string name="about_origin_license_label">原專案授權條款</string>
+    <string name="about_origin_license">GNU General Public License v3.0 (GPL-3.0)</string>
+
+    <string name="about_modifications_title">主要修改</string>
+    <string name="about_mod_intro">本應用是基於原專案 AppOps 模組思路的獨立重寫版本。主要修改包括：</string>
+    <string name="about_mod_1">介面調整為類似 HyperOS 風格；</string>
+    <string name="about_mod_2">原文字按鈕改為圓角矩形；</string>
+    <string name="about_mod_3">拆分為獨立應用以便單獨散發；</string>
+    <string name="about_mod_4">增加主題色色盤與三語言設定。</string>
+
+    <string name="about_modified_date">修改日期：2026-12-29</string>
+    <string name="about_completion_time">製作完成時間：2026-12-29 20:00–21:00</string>
+
+    <string name="about_license_intro">本應用同樣以 GPL-3.0 協議發布。你可以自由使用、修改和散發，但散發修改版本時必須同樣以 GPL-3.0 開源，並保留上述原作者資訊與授權聲明。</string>
+    <string name="about_license_url">https://www.gnu.org/licenses/gpl-3.0.html</string>
+    <string name="about_warranty">本程式不提供任何擔保，作者不對使用後果承擔責任。</string>
+    <string name="about_view_full_license">檢視 GPL-3.0 授權條款全文</string>
+    <string name="about_license_show_more">展開授權說明</string>
+    <string name="about_license_show_less">收起授權說明</string>
+    <string name="about_license_full">本程式為自由軟體：你可在 GNU General Public License 第 3 版（GPL-3.0）允許的條款下重新散發及／或修改它。本程式按「現狀」提供，不提供任何明示或暗示的擔保，包括但不限於適銷性與特定用途適用性的暗示擔保。授權條款全文請造訪上方連結。</string>
+</resources>
