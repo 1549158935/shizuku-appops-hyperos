@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">应用管理</string>
+
+    <string name="status_not_running">未检测到 Shizuku：请先安装并启动 Shizuku</string>
+    <string name="status_no_permission">Shizuku 已连接，尚未授权本应用</string>
+    <string name="status_granted">Shizuku 已授权（以 shell 身份运行）</string>
+    <string name="grant">授权 Shizuku</string>
+
+    <string name="system">系统应用</string>
+    <string name="third_party">第三方应用</string>
+    <string name="enabled">已启用</string>
+    <string name="disabled">已停用</string>
+
+    <string name="force_stop">强制停止</string>
+    <string name="clear_data">清除数据</string>
+    <string name="uninstall">卸载应用</string>
+    <string name="open_system_details">系统应用详情</string>
+    <string name="toggle_enable">启用</string>
+    <string name="toggle_disable">停用</string>
+
+    <string name="perm_section">权限</string>
+    <string name="info_storage">存储与缓存</string>
+    <string name="storage_unavailable">当前权限下无法获取（需要系统存储统计权限）</string>
+
+    <string name="confirm_clear_title">确认清除数据</string>
+    <string name="confirm_clear_msg">清除数据将删除该应用的全部本地数据（账号、缓存、设置等），且不可恢复。确定继续吗？</string>
+    <string name="confirm_clear_system_msg">警告：这是系统应用，清除数据可能导致相关系统功能异常。仅在明确了解后果时继续。</string>
+    <string name="confirm_disable_title">确认停用应用</string>
+    <string name="confirm_disable_msg">停用后该应用及其功能将不可用。若为系统应用，误停用可能导致系统界面或功能异常，甚至无法正常启动。确定继续吗？</string>
+    <string name="confirm_uninstall_title">确认卸载</string>
+    <string name="confirm_uninstall_msg">卸载后该应用及其数据将被删除。确定继续吗？</string>
+
+    <string name="action_ok">确定</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_settings">设置</string>
+
+    <string name="state_granted">已授予</string>
+    <string name="state_denied">已拒绝</string>
+    <string name="state_locked">不可修改</string>
+    <string name="appops_prefix">AppOps：</string>
+    <string name="sensitive_tag">敏感</string>
+
+    <string name="uid">UID</string>
+    <string name="version">版本</string>
+    <string name="first_install">首次安装</string>
+    <string name="last_update">最后更新</string>
+    <string name="app_name_title">应用名称</string>
+    <string name="pkg_name">包名</string>
+
+    <string name="action_failed">操作失败</string>
+    <string name="action_success">操作完成</string>
+    <string name="shizuku_unavailable">Shizuku 未授权或未连接，无法执行操作</string>
+    <string name="unavailable">不可用</string>
+
+    <string name="tab_list">应用列表</string>
+    <string name="tab_perm">按权限浏览</string>
+    <string name="search_hint">搜索应用名称或包名</string>
+
+    <string name="filter_all">全部</string>
+    <string name="filter_user">用户应用</string>
+    <string name="filter_system">系统应用</string>
+    <string name="filter_disabled">已禁用</string>
+    <string name="filter_stopped">已停止</string>
+    <string name="filter_privileged">特权应用</string>
+    <string name="filter_special">特殊存取</string>
+
+    <string name="section_detail">应用详情</string>
+    <string name="section_system_perm">系统权限</string>
+    <string name="section_runtime_perm">运行时权限</string>
+    <string name="section_ops">应用操作（AppOps）</string>
+    <string name="section_battery">电池</string>
+    <string name="section_network">网络</string>
+
+    <string name="battery_whitelist">电池优化白名单</string>
+    <string name="battery_on">已在白名单（后台不受限制）</string>
+    <string name="battery_off">不在白名单（后台可能被限制）</string>
+    <string name="network_unavailable">当前权限下无法获取网络流量与连接信息</string>
+    <string name="perm_counts">%1$d / %2$d 已授予</string>
+    <string name="special_note">特殊存取状态仅展示当前可安全读取的项目；其余需在详情页授权 Shizuku 后查看</string>
+
+    <!-- 设置页 -->
+    <string name="settings_title">设置</string>
+    <string name="settings_appearance">外观</string>
+    <string name="settings_language">语言</string>
+    <string name="settings_about">关于</string>
+
+    <string name="accent_color">主题色 / 强调色</string>
+    <string name="accent_preset_label">预设颜色</string>
+    <string name="accent_custom">自定义颜色</string>
+    <string name="accent_reset_default">恢复默认颜色</string>
+    <string name="accent_preview">预览</string>
+
+    <string name="lang_name_zh">简体中文</string>
+    <string name="lang_name_en">English</string>
+    <string name="lang_name_zh_tw">繁體中文</string>
+
+    <!-- 关于页 -->
+    <string name="about_version_beta">测试版</string>
+    <string name="about_free_notice">本应用免费下载、无广告、无内购。</string>
+
+    <string name="about_derived_title">开源声明</string>
+    <string name="about_derived_intro">本应用基于以下开源项目修改而来：</string>
+    <string name="about_origin_project_label">原项目名称</string>
+    <string name="about_origin_project">OmniShizuku（AppOps 模块）</string>
+    <string name="about_origin_author_label">原作者</string>
+    <string name="about_origin_author">krishna3163</string>
+    <string name="about_origin_repo_label">原项目地址</string>
+    <string name="about_origin_repo_url">https://github.com/krishna3163/OmniShizuku</string>
+    <string name="about_origin_license_label">原项目许可证</string>
+    <string name="about_origin_license">GNU General Public License v3.0 (GPL-3.0)</string>
+
+    <string name="about_modifications_title">主要修改</string>
+    <string name="about_mod_intro">本应用是基于原项目 AppOps 模块思路的独立重写版本。主要修改包括：</string>
+    <string name="about_mod_1">界面调整为类似 HyperOS 风格；</string>
+    <string name="about_mod_2">原文字按钮改为圆角矩形；</string>
+    <string name="about_mod_3">拆分为独立应用以便单独分发；</string>
+    <string name="about_mod_4">增加主题色色盘与三语言设置。</string>
+
+    <string name="about_modified_date">修改日期：2026-12-29</string>
+    <string name="about_completion_time">制作完成时间：2026-12-29 20:00–21:00</string>
+
+    <string name="about_license_intro">本应用同样以 GPL-3.0 协议发布。你可以自由使用、修改和分发，但分发修改版本时必须同样以 GPL-3.0 开源，并保留上述原作者信息与许可证声明。</string>
+    <string name="about_license_url">https://www.gnu.org/licenses/gpl-3.0.html</string>
+    <string name="about_warranty">本程序不提供任何担保，作者不对使用后果承担责任。</string>
+    <string name="about_view_full_license">查看 GPL-3.0 许可证全文</string>
+    <string name="about_license_show_more">展开许可证说明</string>
+    <string name="about_license_show_less">收起许可证说明</string>
+    <string name="about_license_full">本程序为自由软件：你可以在 GNU General Public License 第 3 版（GPL-3.0）所允许的条款下重新分发和/或修改它。本程序按“现状”提供，不提供任何明示或暗示的担保，包括但不限于适销性与特定用途适用性的暗示担保。许可证全文请访问上方链接。</string>
+</resources>
