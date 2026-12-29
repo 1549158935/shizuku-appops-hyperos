@@ -14,7 +14,7 @@ build/
 .caches/
 build.log
 
-# 签名密钥（本项目仅使用 Debug 签名，仓库内不存放任何 keystore）
+# 签名密钥（keystore 与密码只离线保存，不进入源码仓库）
 *.keystore
 *.jks
 *.p12
