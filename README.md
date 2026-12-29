@@ -2,6 +2,19 @@
 
 一个基于 Shizuku 的安卓应用管理小工具：查看应用权限、运行时权限和 AppOps（应用操作）状态，并在授权后切换可用操作。不需要 root，界面采用 HyperOS 风格的大圆角卡片。
 
+## 截图
+
+| 应用列表与筛选 | 应用详情与权限 | 列表浏览 |
+| --- | --- | --- |
+| ![应用列表](https://aka.doubaocdn.com/s/ynLbWOePNV) | ![应用详情](https://aka.doubaocdn.com/s/2VsIdOlgee) | ![列表浏览](https://aka.doubaocdn.com/s/tw0InjIYlZ) |
+
+## 下载
+
+- Release APK：[shizuku-appops-hyperos-v1.0-test-release.apk](https://aka.doubaocdn.com/s/ZcuMjvCKAe)
+- 源码包：[shizuku-appops-hyperos-source.zip](https://aka.doubaocdn.com/s/no6HQhMg2j)
+
+> 当前构建为测试版；APK 已使用离线 keystore 正式签名。源码仓库不包含 keystore 与密码。
+
 ## 先说清楚来源与许可证
 
 本应用基于 [OmniShizuku](https://github.com/krishna3163/OmniShizuku) 的 AppOps 模块修改而来，是 GPL-3.0 衍生作品：
