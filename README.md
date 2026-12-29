@@ -11,7 +11,7 @@
 ## 下载
 
 - Release APK：[shizuku-appops-hyperos-v1.0-test-release.apk](https://aka.doubaocdn.com/s/VTHUp0trBA)
-- 源码包：[shizuku-appops-hyperos-source.zip](https://aka.doubaocdn.com/s/xE8VbxQWQD)
+- 源码：[GitHub 仓库](https://github.com/1549158935/shizuku-appops-hyperos)
 
 > 当前构建为测试版；APK 已使用离线 keystore 正式签名。源码仓库不包含 keystore 与密码。
 
